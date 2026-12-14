@@ -1,6 +1,6 @@
 # Jim Simons Archive
 
-- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 36 sourced episodes with verification status.
+- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 43 sourced episodes with verification status.
 
 A structured Markdown archive of public material by and about **James Harris "Jim" Simons** (1938–2024): mathematician (Chern–Simons invariants), founder of Renaissance Technologies, and philanthropist (Simons Foundation, Math for America). Modeled on [warren-buffett-archive](https://github.com/dmarlin-umich/warren-buffett-archive).
 

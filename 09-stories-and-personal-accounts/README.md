@@ -8,13 +8,13 @@ Rows come from Simons's talks, profiles, the Simons Foundation and the timeline 
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. The status column says whether a row is his own account, a colleague's, or reporting.
 
-**36 episodes** across 3 sections.
+**43 episodes** across 3 sections.
 
 ## Sections
 
 - [Life and career (21)](#life-and-career)
 - [Entries already in this repo (4)](#entries-already-in-this-repo)
-- [Small moments: neighbors, family, coworkers, chance meetings (11)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (18)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Life and career
 
@@ -55,8 +55,15 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. The status column
 
 | Date | Episode | Verification status | Summary | Source |
 | --- | --- | --- | --- | --- |
+| 1950s–60s | Poker until morning at MIT and IDA | Book account | Simons played high-stakes poker that ran until morning, often walking off with colleagues' cash. | [The Man Who Solved the Market (PDF)](https://s3.ap-south-1.amazonaws.com/storeassets.im-cdn.com/temp/cuploads/ap-south-1:cf57593f-4ea2-4a77-b6ca-efcb0544fad0/success--point/products/1597834756404The-Man-Who-Solved-The-Market.pdf) |
+| 1958 | Sleeping in small-town jails | Simons's firsthand account | On the scooter trip to Bogotá, if a little town had a jail they asked to sleep in it because they knew they'd be safe; by Costa Rica they were out of money and living on bananas. | [MIT Technology Review](https://www.technologyreview.com/2016/10/18/156740/the-polymath-philanthropist/) |
+| 1958 | A summer of croquet in Bogotá | Profile | Simons and Jimmy Mayer reached Bogotá, where classmate Edmundo Esquenazi welcomed them and they spent the summer playing croquet. | [MIT Technology Review](https://www.technologyreview.com/2016/10/18/156740/the-polymath-philanthropist/) |
+| 1960s | Bored waiting for the factory | Profile | Building the factory took so long he got bored and came back to math. | [Faster Than Normal](https://fasterthannormal.co/people/jim-simons) |
+| 1964 | The floor-tile factory with MIT friends | Profile | With two Colombian poker buddies from MIT and money scraped together with his father, Simons backed a vinyl floor-tile factory; it later pivoted to pipes and gave him his first real stake. | [Bloomberg (Stanford copy)](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1122/renaissance.html) · [Novel Investor](https://novelinvestor.com/wise-words-from-jim-simons/) |
 | 1970s | The tennis racket on the office floor | Book account · Zuckerman | Simons once walked into his Stony Brook office in tennis clothes, threw his racket down, and told a colleague he'd quit if the job required any more flattering of superiors. | [The Man Who Solved the Market (PDF)](https://s3.ap-south-1.amazonaws.com/storeassets.im-cdn.com/temp/cuploads/ap-south-1:cf57593f-4ea2-4a77-b6ca-efcb0544fad0/success--point/products/1597834756404The-Man-Who-Solved-The-Market.pdf) |
 | 1970s | He treated a nervous visitor nicely | Colleague's memorial tribute | A mathematician who visited Stony Brook in 1971 before finishing his degree remembered that Simons, the young chair, treated him nicely. | [AMS Notices memorial](https://www.ams.org/notices/202501/rnoti-p32.pdf) |
+| 1970s | Lenny Baum, the homebody | Book account | Unlike Simons, Lenny Baum was a homebody who spent little time socializing or playing poker; Simons admired how he wrung structure out of raw data. | [The Man Who Solved the Market (PDF)](https://s3.ap-south-1.amazonaws.com/storeassets.im-cdn.com/temp/cuploads/ap-south-1:cf57593f-4ea2-4a77-b6ca-efcb0544fad0/success--point/products/1597834756404The-Man-Who-Solved-The-Market.pdf) · [AMS Notices memorial](https://www.ams.org/notices/202501/rnoti-p32.pdf) |
+| 1970s | Marilyn, the grad student who helped with his kids | Bloomberg reporting | He met Marilyn Hawrys, an economics grad student at Stony Brook who helped look after his children; she became his second wife. | [Bloomberg (Stanford copy)](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1122/renaissance.html) |
 | 1990s | Defending an employee's politics | Biographer's account | Unable to fire an employee for his political spending and liking him personally, Simons said who was he to tell him how to spend his own money. | [Ritholtz transcript](https://ritholtz.com/2019/11/transcript-greg-zuckerman/) |
 | 1999 | Declining a reporter, 'respectfully' | Reporter's account | An Institutional Investor reporter asked to spend time with Simons at East Setauket; an executive called back to say Simons respectfully declined. | [Institutional Investor](https://www.institutionalinvestor.com/article/2d8fdgcc7m6nhdc3cq134/culture/our-man-in-east-setauket) |
 | 2000s | Dozing through a pitch, then shredding it | Reported scene · Berkeley alumni magazine | During a presentation on Island ECN Simons seemed asleep, his Merit burning down in the ashtray; when it ended he lit another and listed every one of the company's major weaknesses. | [California magazine](https://alumni.berkeley.edu/california-magazine/spring-2016-war-stories/world-s-smartest-billionaire-james-simons-cal-alumnus) |
