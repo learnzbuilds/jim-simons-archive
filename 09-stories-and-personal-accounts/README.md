@@ -8,13 +8,13 @@ Rows come from Simons's talks, profiles, the Simons Foundation and the timeline 
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. The status column says whether a row is his own account, a colleague's, or reporting.
 
-**43 episodes** across 3 sections.
+**48 episodes** across 3 sections.
 
 ## Sections
 
 - [Life and career (21)](#life-and-career)
 - [Entries already in this repo (4)](#entries-already-in-this-repo)
-- [Small moments: neighbors, family, coworkers, chance meetings (18)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (23)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Life and career
 
@@ -64,6 +64,8 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. The status column
 | 1970s | He treated a nervous visitor nicely | Colleague's memorial tribute | A mathematician who visited Stony Brook in 1971 before finishing his degree remembered that Simons, the young chair, treated him nicely. | [AMS Notices memorial](https://www.ams.org/notices/202501/rnoti-p32.pdf) |
 | 1970s | Lenny Baum, the homebody | Book account | Unlike Simons, Lenny Baum was a homebody who spent little time socializing or playing poker; Simons admired how he wrung structure out of raw data. | [The Man Who Solved the Market (PDF)](https://s3.ap-south-1.amazonaws.com/storeassets.im-cdn.com/temp/cuploads/ap-south-1:cf57593f-4ea2-4a77-b6ca-efcb0544fad0/success--point/products/1597834756404The-Man-Who-Solved-The-Market.pdf) · [AMS Notices memorial](https://www.ams.org/notices/202501/rnoti-p32.pdf) |
 | 1970s | Marilyn, the grad student who helped with his kids | Bloomberg reporting | He met Marilyn Hawrys, an economics grad student at Stony Brook who helped look after his children; she became his second wife. | [Bloomberg (Stanford copy)](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1122/renaissance.html) |
+| 1970s | Hiring Gromov with no committee meeting | Colleague's memorial tribute | A Stony Brook colleague recalled asking about hiring Mikhail Gromov; Simons told him immediately to go ahead, no committee needed. | [AMS Notices memorial](https://www.ams.org/notices/202501/rnoti-p32.pdf) |
+| 1971 | A colloquium invite and dinner | Colleague's memorial tribute | The same 1971 visitor wrote that Simons asked him to give a colloquium and invited him to dinner. | [AMS Notices memorial](https://www.ams.org/notices/202501/rnoti-p32.pdf) |
 | 1990s | Defending an employee's politics | Biographer's account | Unable to fire an employee for his political spending and liking him personally, Simons said who was he to tell him how to spend his own money. | [Ritholtz transcript](https://ritholtz.com/2019/11/transcript-greg-zuckerman/) |
 | 1999 | Declining a reporter, 'respectfully' | Reporter's account | An Institutional Investor reporter asked to spend time with Simons at East Setauket; an executive called back to say Simons respectfully declined. | [Institutional Investor](https://www.institutionalinvestor.com/article/2d8fdgcc7m6nhdc3cq134/culture/our-man-in-east-setauket) |
 | 2000s | Dozing through a pitch, then shredding it | Reported scene · Berkeley alumni magazine | During a presentation on Island ECN Simons seemed asleep, his Merit burning down in the ashtray; when it ended he lit another and listed every one of the company's major weaknesses. | [California magazine](https://alumni.berkeley.edu/california-magazine/spring-2016-war-stories/world-s-smartest-billionaire-james-simons-cal-alumnus) |
@@ -71,5 +73,8 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. The status column
 | 2006– | Visiting remote hospitals in Nepal | Local news | Jim and Marilyn visited Nepal regularly, traveling to remote hospitals that became part of the Nick Simons Institute, named for their son. | [TBR News Media](https://tbrnewsmedia.com/tag/jim-simons/) |
 | 2008 | A yacht named Archimedes | Reference entry | His 2008 Feadship was named Archimedes, after the Greek mathematician. | [SuperYachtFan](https://www.superyachtfan.com/yacht/archimedes/owner/) |
 | 2010 | His wife's question on the drive to MIT | Retelling | Driving to MIT for his 2010 talk, a year into retirement, his wife asked what he planned to say. | [Ted Merz thread](https://x.com/TedMerz/status/1789282939085242410) |
+| 2010s | Dinner in Stony Brook about doing something new | Colleague's account | At dinner at a small Stony Brook restaurant, Simons told Simons Institute founders he wanted to back new things rather than conventional philanthropy. | [Simons Institute](https://simons.berkeley.edu/news/remembering-jim-simons) |
+| 2010s | A Stony Brook grad runs into him at lectures | Hacker News comment | A Stony Brook graduate wrote that he'd see Simons sitting in on talks at the Simons Center like any other attendee. | [Hacker News](https://news.ycombinator.com/item?id=21505305) |
+| 2015 | 'The only thing I thought about was I would be a mathematician' | Simons's firsthand account · Numberphile | In a Numberphile interview Simons said he liked everything about math as a boy and never thought about being anything else. | [YouTube (Numberphile)](https://www.youtube.com/watch?v=QNznD9hMEh0) |
 | 2019 | No socks because they take time | Recorded event · Bloomberg | At a Princeton fundraiser, Simons said he only that night learned Einstein didn't wear socks; he skipped them because they take time to put on. Handed a crystal ashtray, he pulled a Merit from his jacket and joked that after 66 years of smoking it wouldn't hurt him. | [Bloomberg via inkl](https://www.inkl.com/news/jim-simons-goes-sockless-like-einstein-to-raise-money-for-princeton-scholars-haven) |
 | 2019 | Two packs of Merits a day | Biographer's account | Greg Zuckerman described Simons chain-smoking two packs of Merits a day, convinced it wouldn't hurt him. | [Ritholtz transcript](https://ritholtz.com/2019/11/transcript-greg-zuckerman/) |
