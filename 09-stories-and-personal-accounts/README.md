@@ -8,13 +8,13 @@ Rows come from Simons's talks, profiles, the Simons Foundation and the timeline 
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. The status column says whether a row is his own account, a colleague's, or reporting.
 
-**30 episodes** across 3 sections.
+**36 episodes** across 3 sections.
 
 ## Sections
 
 - [Life and career (21)](#life-and-career)
 - [Entries already in this repo (4)](#entries-already-in-this-repo)
-- [Small moments: neighbors, family, coworkers, chance meetings (5)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (11)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Life and career
 
@@ -57,6 +57,12 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. The status column
 | --- | --- | --- | --- | --- |
 | 1970s | The tennis racket on the office floor | Book account · Zuckerman | Simons once walked into his Stony Brook office in tennis clothes, threw his racket down, and told a colleague he'd quit if the job required any more flattering of superiors. | [The Man Who Solved the Market (PDF)](https://s3.ap-south-1.amazonaws.com/storeassets.im-cdn.com/temp/cuploads/ap-south-1:cf57593f-4ea2-4a77-b6ca-efcb0544fad0/success--point/products/1597834756404The-Man-Who-Solved-The-Market.pdf) |
 | 1970s | He treated a nervous visitor nicely | Colleague's memorial tribute | A mathematician who visited Stony Brook in 1971 before finishing his degree remembered that Simons, the young chair, treated him nicely. | [AMS Notices memorial](https://www.ams.org/notices/202501/rnoti-p32.pdf) |
+| 1990s | Defending an employee's politics | Biographer's account | Unable to fire an employee for his political spending and liking him personally, Simons said who was he to tell him how to spend his own money. | [Ritholtz transcript](https://ritholtz.com/2019/11/transcript-greg-zuckerman/) |
+| 1999 | Declining a reporter, 'respectfully' | Reporter's account | An Institutional Investor reporter asked to spend time with Simons at East Setauket; an executive called back to say Simons respectfully declined. | [Institutional Investor](https://www.institutionalinvestor.com/article/2d8fdgcc7m6nhdc3cq134/culture/our-man-in-east-setauket) |
 | 2000s | Dozing through a pitch, then shredding it | Reported scene · Berkeley alumni magazine | During a presentation on Island ECN Simons seemed asleep, his Merit burning down in the ashtray; when it ended he lit another and listed every one of the company's major weaknesses. | [California magazine](https://alumni.berkeley.edu/california-magazine/spring-2016-war-stories/world-s-smartest-billionaire-james-simons-cal-alumnus) |
+| 2000s | A 15-by-20 office off Route 25A | Bloomberg reporting | When not in Manhattan Simons worked from a 15-by-20-foot office on Renaissance's gated campus in East Setauket. | [Bloomberg (Stanford course copy)](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1122/renaissance.html) |
+| 2006– | Visiting remote hospitals in Nepal | Local news | Jim and Marilyn visited Nepal regularly, traveling to remote hospitals that became part of the Nick Simons Institute, named for their son. | [TBR News Media](https://tbrnewsmedia.com/tag/jim-simons/) |
+| 2008 | A yacht named Archimedes | Reference entry | His 2008 Feadship was named Archimedes, after the Greek mathematician. | [SuperYachtFan](https://www.superyachtfan.com/yacht/archimedes/owner/) |
 | 2010 | His wife's question on the drive to MIT | Retelling | Driving to MIT for his 2010 talk, a year into retirement, his wife asked what he planned to say. | [Ted Merz thread](https://x.com/TedMerz/status/1789282939085242410) |
 | 2019 | No socks because they take time | Recorded event · Bloomberg | At a Princeton fundraiser, Simons said he only that night learned Einstein didn't wear socks; he skipped them because they take time to put on. Handed a crystal ashtray, he pulled a Merit from his jacket and joked that after 66 years of smoking it wouldn't hurt him. | [Bloomberg via inkl](https://www.inkl.com/news/jim-simons-goes-sockless-like-einstein-to-raise-money-for-princeton-scholars-haven) |
+| 2019 | Two packs of Merits a day | Biographer's account | Greg Zuckerman described Simons chain-smoking two packs of Merits a day, convinced it wouldn't hurt him. | [Ritholtz transcript](https://ritholtz.com/2019/11/transcript-greg-zuckerman/) |
